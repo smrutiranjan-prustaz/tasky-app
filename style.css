@@ -1,0 +1,134 @@
+body {
+ 
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: linear-gradient(135deg, #66ead2, #edfdff);
+  color: #fff;
+}
+#main {
+  
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.containner {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  width: 350px;
+  text-align: center;
+}
+.containner2 {
+  height: 200px;;
+  max-height: 500vh;
+  overflow-y: auto;
+  scrollbar-width: none;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  color: #012c38;
+}
+
+ h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-size: 1.3em;
+  color: rgb(0, 36, 27);
+}
+
+#taskInput {
+  width: 80%;
+  padding: 12px 15px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  font-size: 1em;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+#taskInput:focus {
+  box-shadow: 0 0 10px #00ffb7;
+}
+
+#Btn {
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #08909f;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#Btn:hover {
+  background: #23e370;
+  transform: translateY(-2px);
+}
+
+#taskList {
+  list-style: none;
+  margin-top: 10px;
+  padding: 0;
+}
+
+.task_list {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px 15px;
+  margin: 10px 0;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task_list:hover {
+  background: rgb(255, 255, 255);
+  color: black;
+}
+
+.completed {
+ 
+  color: #f6f6f6;
+  background: rgb(1, 23, 16);
+  transform: scale(0.98);
+  opacity: 0.8;
+ 
+  transition: 0.3s ease;
+ 
+}
+
+.remove_Btn {
+  background: #0ba8b3;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.remove_Btn:hover {
+  background: #d00b5a;
+  transform: scale(1.1);
+}
